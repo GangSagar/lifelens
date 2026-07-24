@@ -1,0 +1,162 @@
+{
+  "communities": {
+    "0": [
+      "agent_ai_rules",
+      "api_contract",
+      "authentication",
+      "changelog",
+      "dashboard",
+      "deployment_guide",
+      "design",
+      "prd",
+      "readme",
+      "testing_plan"
+    ],
+    "1": [
+      "backend_ai_provider",
+      "backend_sync_service",
+      "lld"
+    ],
+    "2": [
+      "hld",
+      "schema",
+      "sync_design"
+    ],
+    "3": [
+      "architecture",
+      "backend_plugin_base"
+    ],
+    "4": [
+      "implementation_plan",
+      "todo_tracker"
+    ],
+    "5": [
+      "agent_agents"
+    ],
+    "6": [
+      "agents_agents"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2,
+    "1": 0.6666666666666666,
+    "2": 0.6666666666666666,
+    "3": 1.0,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0
+  },
+  "gods": [
+    {
+      "id": "readme",
+      "label": "LifeLens: Personal Life Analytics Platform",
+      "degree": 16
+    },
+    {
+      "id": "lld",
+      "label": "Low-Level Design (LLD): LifeLens",
+      "degree": 3
+    },
+    {
+      "id": "sync_design",
+      "label": "Synchronization Engine Design: LifeLens",
+      "degree": 3
+    },
+    {
+      "id": "architecture",
+      "label": "Architecture Guidelines: LifeLens",
+      "degree": 2
+    },
+    {
+      "id": "hld",
+      "label": "High-Level Design (HLD): LifeLens",
+      "degree": 2
+    },
+    {
+      "id": "implementation_plan",
+      "label": "Implementation Plan: LifeLens",
+      "degree": 2
+    },
+    {
+      "id": "schema",
+      "label": "Database Schema: LifeLens",
+      "degree": 2
+    },
+    {
+      "id": "todo_tracker",
+      "label": "TODO Tracker: LifeLens Backlog",
+      "degree": 2
+    },
+    {
+      "id": "agent_ai_rules",
+      "label": "AI Prompter Rules: LifeLens",
+      "degree": 1
+    },
+    {
+      "id": "api_contract",
+      "label": "API Contract: LifeLens",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "LifeLens: Personal Life Analytics Platform",
+      "target": "AI Prompter Rules: LifeLens",
+      "source_files": [
+        "docs/README.md",
+        ".agent/AI_Rules.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; peripheral node `AI Prompter Rules: LifeLens` unexpectedly reaches hub `LifeLens: Personal Life Analytics Platform`"
+    },
+    {
+      "source": "LifeLens: Personal Life Analytics Platform",
+      "target": "Architecture Guidelines: LifeLens",
+      "source_files": [
+        "docs/README.md",
+        "docs/Architecture.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities; peripheral node `Architecture Guidelines: LifeLens` unexpectedly reaches hub `LifeLens: Personal Life Analytics Platform`"
+    },
+    {
+      "source": "LifeLens: Personal Life Analytics Platform",
+      "target": "High-Level Design (HLD): LifeLens",
+      "source_files": [
+        "docs/README.md",
+        "docs/HLD.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities; peripheral node `High-Level Design (HLD): LifeLens` unexpectedly reaches hub `LifeLens: Personal Life Analytics Platform`"
+    },
+    {
+      "source": "LifeLens: Personal Life Analytics Platform",
+      "target": "Implementation Plan: LifeLens",
+      "source_files": [
+        "docs/README.md",
+        "docs/Implementation_Plan.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities; peripheral node `Implementation Plan: LifeLens` unexpectedly reaches hub `LifeLens: Personal Life Analytics Platform`"
+    },
+    {
+      "source": "LifeLens: Personal Life Analytics Platform",
+      "target": "Database Schema: LifeLens",
+      "source_files": [
+        "docs/README.md",
+        "docs/Schema.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities; peripheral node `Database Schema: LifeLens` unexpectedly reaches hub `LifeLens: Personal Life Analytics Platform`"
+    }
+  ],
+  "tokens": {
+    "input": 24755,
+    "output": 1562
+  }
+}

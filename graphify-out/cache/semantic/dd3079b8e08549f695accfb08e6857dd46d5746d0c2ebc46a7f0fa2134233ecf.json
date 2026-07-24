@@ -1,0 +1,1 @@
+{"nodes": [{"id": "agents_agents", "label": "AI Prompter Rules: LifeLens", "file_type": "document", "source_file": ".agents/AGENTS.md"}], "edges": [{"source": "agents_agents", "target": "implementation_rules", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": ".agents/AGENTS.md"}], "hyperedges": []}

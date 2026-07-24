@@ -1,0 +1,210 @@
+{
+  "communities": {
+    "0": [
+      "activity_models",
+      "ai_engine_models",
+      "ai_providers_base",
+      "ai_providers_gemini",
+      "ai_tasks",
+      "auth_backend",
+      "auth_models",
+      "backend_requirements",
+      "implementation_plan",
+      "query_service",
+      "sync_services",
+      "timeline_component"
+    ],
+    "1": [
+      "agent_ai_rules",
+      "api_contract",
+      "authentication",
+      "changelog",
+      "dashboard",
+      "deployment_guide",
+      "design",
+      "prd",
+      "readme",
+      "testing_plan"
+    ],
+    "2": [
+      "agents_agents",
+      "agents_implementation_rules",
+      "backend_apps_ai_engine",
+      "backend_apps_analytics",
+      "backend_apps_sync",
+      "docs_ai_rules",
+      "docs_readme",
+      "docs_todo_tracker",
+      "implementation_rules",
+      "todo_tracker"
+    ],
+    "3": [
+      "hld_ai_engine",
+      "hld_edge_collectors",
+      "hld_neon_postgresql",
+      "hld_sync_engine",
+      "prd_lifelens_vision",
+      "sync_design_deduplication",
+      "sync_design_priority_algorithm"
+    ],
+    "4": [
+      "architecture_clean_architecture",
+      "hld_backend_core",
+      "implementation_plan_phase1"
+    ],
+    "5": [
+      "backend_ai_provider",
+      "backend_sync_service",
+      "lld"
+    ],
+    "6": [
+      "hld",
+      "schema",
+      "sync_design"
+    ],
+    "7": [
+      "architecture",
+      "backend_plugin_base"
+    ],
+    "8": [
+      "hld_analytical_portal",
+      "hld_clerk_auth"
+    ],
+    "9": [
+      "agent_agents"
+    ],
+    "10": [
+      "architecture_baseplugin"
+    ],
+    "11": [
+      "backend_settings"
+    ]
+  },
+  "cohesion": {
+    "0": 0.21212121212121213,
+    "1": 0.2,
+    "2": 0.3111111111111111,
+    "3": 0.2857142857142857,
+    "4": 0.6666666666666666,
+    "5": 0.6666666666666666,
+    "6": 0.6666666666666666,
+    "7": 1.0,
+    "8": 1.0,
+    "9": 1.0,
+    "10": 1.0,
+    "11": 1.0
+  },
+  "gods": [
+    {
+      "id": "readme",
+      "label": "LifeLens: Personal Life Analytics Platform",
+      "degree": 17
+    },
+    {
+      "id": "implementation_plan",
+      "label": "Implementation Plan: LifeLens",
+      "degree": 12
+    },
+    {
+      "id": "todo_tracker",
+      "label": "TODO Tracker: LifeLens Backlog",
+      "degree": 6
+    },
+    {
+      "id": "agents_agents",
+      "label": "AI Prompter Rules: LifeLens",
+      "degree": 5
+    },
+    {
+      "id": "docs_ai_rules",
+      "label": "AI Rules Documentation",
+      "degree": 5
+    },
+    {
+      "id": "docs_todo_tracker",
+      "label": "TODO Tracker: LifeLens Backlog",
+      "degree": 5
+    },
+    {
+      "id": "hld_sync_engine",
+      "label": "Sync Engine Controller",
+      "degree": 4
+    },
+    {
+      "id": "lld",
+      "label": "Low-Level Design (LLD): LifeLens",
+      "degree": 3
+    },
+    {
+      "id": "sync_design",
+      "label": "Synchronization Engine Design: LifeLens",
+      "degree": 3
+    },
+    {
+      "id": "query_service",
+      "label": "backend/apps/analytics/query_service.py",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "backend/apps/ai_engine/providers/gemini.py",
+      "target": "AI Prompter Rules: LifeLens",
+      "source_files": [
+        "backend/apps/ai_engine/providers/gemini.py",
+        ".agents/AGENTS.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 code); connects across different repos/directories; bridges separate communities; peripheral node `backend/apps/ai_engine/providers/gemini.py` unexpectedly reaches hub `AI Prompter Rules: LifeLens`"
+    },
+    {
+      "source": "AI Prompter Rules: LifeLens",
+      "target": "AI Rules Documentation",
+      "source_files": [
+        ".agents/AGENTS.md",
+        "docs/AI_Rules.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Implementation Plan: LifeLens",
+      "target": "backend/apps/activity/models.py",
+      "source_files": [
+        "docs/Implementation_Plan.md",
+        "backend/apps/activity/models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (doc \u2194 code); connects across different repos/directories; peripheral node `backend/apps/activity/models.py` unexpectedly reaches hub `Implementation Plan: LifeLens`"
+    },
+    {
+      "source": "Implementation Plan: LifeLens",
+      "target": "backend/apps/ai_engine/models.py",
+      "source_files": [
+        "docs/Implementation_Plan.md",
+        "backend/apps/ai_engine/models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (doc \u2194 code); connects across different repos/directories; peripheral node `backend/apps/ai_engine/models.py` unexpectedly reaches hub `Implementation Plan: LifeLens`"
+    },
+    {
+      "source": "Implementation Plan: LifeLens",
+      "target": "backend/apps/authentication/auth_backend.py",
+      "source_files": [
+        "docs/Implementation_Plan.md",
+        "backend/apps/authentication/auth_backend.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (doc \u2194 code); connects across different repos/directories; peripheral node `backend/apps/authentication/auth_backend.py` unexpectedly reaches hub `Implementation Plan: LifeLens`"
+    }
+  ],
+  "tokens": {
+    "input": 6435,
+    "output": 3023
+  }
+}

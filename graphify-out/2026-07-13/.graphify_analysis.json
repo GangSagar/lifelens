@@ -1,0 +1,559 @@
+{
+  "communities": {
+    "0": [
+      "frontend_package",
+      "frontend_package_dependencies",
+      "frontend_package_dependencies_clerk_nextjs",
+      "frontend_package_dependencies_lucide_react",
+      "frontend_package_dependencies_next",
+      "frontend_package_dependencies_react",
+      "frontend_package_dependencies_react_dom",
+      "frontend_package_dependencies_recharts",
+      "frontend_package_devdependencies",
+      "frontend_package_devdependencies_eslint",
+      "frontend_package_devdependencies_eslint_config_next",
+      "frontend_package_devdependencies_tailwindcss",
+      "frontend_package_devdependencies_tailwindcss_postcss",
+      "frontend_package_devdependencies_types_node",
+      "frontend_package_devdependencies_types_react",
+      "frontend_package_devdependencies_types_react_dom",
+      "frontend_package_devdependencies_typescript",
+      "frontend_package_name",
+      "frontend_package_private",
+      "frontend_package_scripts",
+      "frontend_package_scripts_build",
+      "frontend_package_scripts_dev",
+      "frontend_package_scripts_lint",
+      "frontend_package_scripts_start",
+      "frontend_package_version"
+    ],
+    "1": [
+      "activity_models",
+      "activity_models_meta",
+      "ai_engine_models",
+      "ai_providers_base",
+      "ai_providers_gemini",
+      "ai_tasks",
+      "auth_backend",
+      "auth_models",
+      "backend_apps_activity_models",
+      "backend_apps_ai_engine_models",
+      "backend_apps_ai_engine_providers_base",
+      "backend_apps_ai_engine_providers_gemini",
+      "backend_apps_ai_engine_providers_ollama",
+      "backend_apps_ai_engine_tasks",
+      "backend_apps_analytics_query_service",
+      "backend_apps_authentication_auth_backend",
+      "backend_apps_authentication_models",
+      "backend_apps_sync_services",
+      "backend_requirements",
+      "frontend_src_components_timeline",
+      "implementation_plan",
+      "query_service",
+      "timeline_component"
+    ],
+    "2": [
+      "frontend_tsconfig",
+      "frontend_tsconfig_compileroptions",
+      "frontend_tsconfig_compileroptions_allowjs",
+      "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "frontend_tsconfig_compileroptions_incremental",
+      "frontend_tsconfig_compileroptions_isolatedmodules",
+      "frontend_tsconfig_compileroptions_jsx",
+      "frontend_tsconfig_compileroptions_lib",
+      "frontend_tsconfig_compileroptions_module",
+      "frontend_tsconfig_compileroptions_moduleresolution",
+      "frontend_tsconfig_compileroptions_noemit",
+      "frontend_tsconfig_compileroptions_paths",
+      "frontend_tsconfig_compileroptions_plugins",
+      "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "frontend_tsconfig_compileroptions_skiplibcheck",
+      "frontend_tsconfig_compileroptions_strict",
+      "frontend_tsconfig_compileroptions_target",
+      "frontend_tsconfig_exclude",
+      "frontend_tsconfig_include",
+      "frontend_tsconfig_paths"
+    ],
+    "3": [
+      "agent_ai_rules",
+      "api_contract",
+      "architecture",
+      "authentication",
+      "backend_ai_provider",
+      "backend_plugin_base",
+      "backend_sync_service",
+      "changelog",
+      "dashboard",
+      "deployment_guide",
+      "design",
+      "hld",
+      "lld",
+      "prd",
+      "readme",
+      "schema",
+      "sync_design",
+      "testing_plan"
+    ],
+    "4": [
+      "activity_models_bucket",
+      "activity_models_bucket_str",
+      "sync_tests",
+      "sync_tests_testauthentication",
+      "sync_tests_testauthentication_setup",
+      "sync_tests_testauthentication_test_api_key_auth_success",
+      "sync_tests_testauthentication_test_api_key_expired_fails",
+      "sync_tests_testauthentication_test_api_key_revoked_fails",
+      "sync_tests_testsyncengine",
+      "sync_tests_testsyncengine_setup",
+      "sync_tests_testsyncengine_test_clock_drift_correction",
+      "sync_tests_testsyncengine_test_events_deduplication",
+      "sync_tests_testsyncengine_test_events_ingestion_and_bucket_creation",
+      "sync_tests_testsyncengine_test_timezone_normalization",
+      "testcase"
+    ],
+    "5": [
+      "activity_models_event",
+      "activity_models_event_str",
+      "apiview",
+      "sync_serializers",
+      "sync_serializers_eventbatchserializer",
+      "sync_serializers_eventbatchserializer_validate_client_time",
+      "sync_serializers_eventserializer",
+      "sync_serializers_eventserializer_validate_timestamp",
+      "sync_services",
+      "sync_services_synceventservice",
+      "sync_services_synceventservice_init",
+      "sync_services_synceventservice_process_ingestion_batch",
+      "sync_views",
+      "sync_views_eventingestionview",
+      "sync_views_eventingestionview_post"
+    ],
+    "6": [
+      "components_timeline",
+      "components_timeline_timeline",
+      "components_timeline_timelineevent",
+      "components_timeline_timelineprops",
+      "dashboard_page",
+      "dashboard_page_dashboard",
+      "dashboard_page_fallbackdistribution",
+      "dashboard_page_fallbackevents",
+      "dashboard_page_fallbacktrends",
+      "lib_api",
+      "lib_api_apifetch",
+      "settings_page",
+      "settings_page_apikey",
+      "settings_page_settingspage"
+    ],
+    "7": [
+      "agents_agents",
+      "agents_implementation_rules",
+      "backend_apps_ai_engine",
+      "backend_apps_analytics",
+      "docs_ai_rules",
+      "implementation_rules",
+      "requirements_google_generativeai",
+      "todo_tracker",
+      "todo_tracker_m4_1",
+      "todo_tracker_m4_2",
+      "todo_tracker_m4_4",
+      "todo_tracker_milestone_4"
+    ],
+    "8": [
+      "activity_apps",
+      "activity_apps_activityconfig",
+      "ai_engine_apps",
+      "ai_engine_apps_aiengineconfig",
+      "analytics_apps",
+      "analytics_apps_analyticsconfig",
+      "appconfig",
+      "authentication_apps",
+      "authentication_apps_authenticationconfig",
+      "sync_apps",
+      "sync_apps_syncconfig"
+    ],
+    "9": [
+      "authentication_auth_backend",
+      "authentication_auth_backend_apikeyauthentication",
+      "authentication_auth_backend_apikeyauthentication_authenticate",
+      "authentication_auth_backend_apikeyauthentication_authenticate_header",
+      "authentication_auth_backend_clerkjwtauthentication",
+      "authentication_auth_backend_clerkjwtauthentication_authenticate",
+      "authentication_auth_backend_clerkjwtauthentication_authenticate_header",
+      "authentication_auth_backend_clerkjwtauthentication_decode_value",
+      "authentication_auth_backend_clerkjwtauthentication_get_jwks",
+      "authentication_auth_backend_clerkjwtauthentication_get_public_key",
+      "authentication_auth_backend_clerkjwtauthentication_verify_token"
+    ],
+    "10": [
+      "authentication_serializers",
+      "authentication_serializers_meta",
+      "authentication_serializers_personalapikeycreateserializer",
+      "authentication_serializers_personalapikeycreateserializer_create",
+      "authentication_serializers_personalapikeycreateserializer_get_secret_key",
+      "authentication_serializers_personalapikeyserializer",
+      "authentication_views",
+      "authentication_views_personalapikeyviewset",
+      "authentication_views_personalapikeyviewset_destroy",
+      "authentication_views_personalapikeyviewset_get_queryset",
+      "authentication_views_personalapikeyviewset_get_serializer_class"
+    ],
+    "11": [
+      "backend_apps_authentication",
+      "backend_apps_sync",
+      "backend_settings",
+      "requirements_psycopg2_binary",
+      "requirements_pyjwt",
+      "todo_tracker_lifelens",
+      "todo_tracker_m2_3",
+      "todo_tracker_m2_4",
+      "todo_tracker_m2_5",
+      "todo_tracker_milestone_2"
+    ],
+    "12": [
+      "hld_ai_engine",
+      "hld_edge_collectors",
+      "hld_neon_postgresql",
+      "hld_sync_engine",
+      "prd_lifelens_vision",
+      "sync_design_deduplication",
+      "sync_design_priority_algorithm"
+    ],
+    "13": [
+      "app_layout",
+      "app_layout_geistmono",
+      "app_layout_geistsans",
+      "app_layout_metadata",
+      "app_layout_rootlayout"
+    ],
+    "14": [
+      "authentication_models",
+      "authentication_models_personalapikey",
+      "authentication_models_personalapikey_has_expired",
+      "authentication_models_personalapikey_save",
+      "authentication_models_personalapikey_str"
+    ],
+    "15": [
+      "backend_apps_activity_migrations_0001_initial_py_migrations_0001_initial",
+      "backend_apps_activity_migrations_0001_initial_py_migrations_0001_initial_migration",
+      "migrations_0001_initial_runsqlifpostgres",
+      "migrations_0001_initial_runsqlifpostgres_database_backwards",
+      "migrations_0001_initial_runsqlifpostgres_database_forwards"
+    ],
+    "16": [
+      "architecture_clean_architecture",
+      "hld_backend_core",
+      "implementation_plan_phase1"
+    ],
+    "17": [
+      "backend_manage",
+      "backend_manage_main",
+      "backend_manage_rationale_8"
+    ],
+    "18": [
+      "config_asgi",
+      "config_asgi_rationale_1",
+      "config_wsgi"
+    ],
+    "19": [
+      "frontend_workspace",
+      "requirements_djangorestframework",
+      "todo_tracker_milestone_3"
+    ],
+    "20": [
+      "src_middleware",
+      "src_middleware_config",
+      "src_middleware_isdashboardroute"
+    ],
+    "21": [
+      "agents_rules",
+      "claude_config"
+    ],
+    "22": [
+      "app_page",
+      "app_page_home"
+    ],
+    "23": [
+      "backend_apps_authentication_migrations_0001_initial_py_migrations_0001_initial",
+      "backend_apps_authentication_migrations_0001_initial_py_migrations_0001_initial_migration"
+    ],
+    "24": [
+      "config_settings",
+      "config_settings_rationale_1"
+    ],
+    "25": [
+      "config_urls",
+      "config_urls_rationale_1"
+    ],
+    "26": [
+      "frontend_eslint_config",
+      "frontend_eslint_config_eslintconfig"
+    ],
+    "27": [
+      "frontend_next_config",
+      "frontend_next_config_nextconfig"
+    ],
+    "28": [
+      "frontend_postcss_config",
+      "frontend_postcss_config_config"
+    ],
+    "29": [
+      "hld_analytical_portal",
+      "hld_clerk_auth"
+    ],
+    "30": [
+      "migrations_0002_alter_personalapikey_prefix",
+      "migrations_0002_alter_personalapikey_prefix_migration"
+    ],
+    "31": [
+      "todo_tracker_lifelens_backlog",
+      "todo_tracker_m1_2"
+    ],
+    "32": [
+      "activity_init"
+    ],
+    "33": [
+      "agent_agents"
+    ],
+    "34": [
+      "ai_engine_init"
+    ],
+    "35": [
+      "analytics_init"
+    ],
+    "36": [
+      "apps_init"
+    ],
+    "37": [
+      "architecture_baseplugin"
+    ],
+    "38": [
+      "authentication_init"
+    ],
+    "39": [
+      "backend_apps_activity_migrations_init_py_migrations_init"
+    ],
+    "40": [
+      "backend_apps_authentication_migrations_init_py_migrations_init"
+    ],
+    "41": [
+      "config_init"
+    ],
+    "42": [
+      "frontend_next_env_d"
+    ],
+    "43": [
+      "frontend_readme"
+    ],
+    "44": [
+      "requirements_django"
+    ],
+    "45": [
+      "sync_init"
+    ],
+    "46": [
+      "todo_tracker_m1_1"
+    ],
+    "47": [
+      "todo_tracker_m1_3"
+    ],
+    "48": [
+      "todo_tracker_m2_1"
+    ],
+    "49": [
+      "todo_tracker_m2_2"
+    ],
+    "50": [
+      "todo_tracker_m2_6"
+    ],
+    "51": [
+      "todo_tracker_m3_1"
+    ],
+    "52": [
+      "todo_tracker_m3_2"
+    ],
+    "53": [
+      "todo_tracker_m3_3"
+    ],
+    "54": [
+      "todo_tracker_m3_4"
+    ],
+    "55": [
+      "todo_tracker_m3_5"
+    ],
+    "56": [
+      "todo_tracker_m4_3"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08,
+    "1": 0.11462450592885376,
+    "2": 0.1,
+    "3": 0.12418300653594772,
+    "4": 0.1523809523809524,
+    "5": 0.1523809523809524,
+    "6": 0.18681318681318682,
+    "7": 0.18181818181818182,
+    "8": 0.18181818181818182,
+    "9": 0.2545454545454545,
+    "10": 0.2,
+    "11": 0.2,
+    "12": 0.2857142857142857,
+    "13": 0.4,
+    "14": 0.4,
+    "15": 0.4,
+    "16": 0.6666666666666666,
+    "17": 0.6666666666666666,
+    "18": 0.6666666666666666,
+    "19": 0.6666666666666666,
+    "20": 0.6666666666666666,
+    "21": 1.0,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0
+  },
+  "gods": [
+    {
+      "id": "implementation_plan",
+      "label": "Implementation Plan: LifeLens",
+      "degree": 23
+    },
+    {
+      "id": "readme",
+      "label": "LifeLens: Personal Life Analytics Platform",
+      "degree": 17
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "sync_tests_testsyncengine",
+      "label": "TestSyncEngine",
+      "degree": 9
+    },
+    {
+      "id": "sync_tests_testauthentication",
+      "label": "TestAuthentication",
+      "degree": 8
+    },
+    {
+      "id": "authentication_auth_backend_clerkjwtauthentication",
+      "label": "ClerkJWTAuthentication",
+      "degree": 7
+    },
+    {
+      "id": "sync_services_synceventservice",
+      "label": "SyncEventService",
+      "degree": 7
+    },
+    {
+      "id": "todo_tracker",
+      "label": "TODO Tracker: LifeLens Backlog",
+      "degree": 6
+    },
+    {
+      "id": "activity_models_event",
+      "label": "Event",
+      "degree": 6
+    },
+    {
+      "id": "authentication_views_personalapikeyviewset",
+      "label": "PersonalAPIKeyViewSet",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "backend/apps/ai_engine/providers/gemini.py",
+      "target": "AI Prompter Rules: LifeLens",
+      "source_files": [
+        "backend/apps/ai_engine/providers/gemini.py",
+        ".agents/AGENTS.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc \u2194 code); connects across different repos/directories; bridges separate communities; peripheral node `backend/apps/ai_engine/providers/gemini.py` unexpectedly reaches hub `AI Prompter Rules: LifeLens`"
+    },
+    {
+      "source": "Implementation Plan: LifeLens",
+      "target": "backend/apps/sync/services.py",
+      "source_files": [
+        "docs/Implementation_Plan.md",
+        "backend/apps/sync/services.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (doc \u2194 code); connects across different repos/directories; bridges separate communities; peripheral node `backend/apps/sync/services.py` unexpectedly reaches hub `Implementation Plan: LifeLens`"
+    },
+    {
+      "source": "AI Prompter Rules: LifeLens",
+      "target": "AI Rules Documentation",
+      "source_files": [
+        ".agents/AGENTS.md",
+        "docs/AI_Rules.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Implementation Plan: LifeLens",
+      "target": "backend/apps/ai_engine/models.py",
+      "source_files": [
+        "docs/Implementation_Plan.md",
+        "backend/apps/ai_engine/models.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (doc \u2194 code); connects across different repos/directories; peripheral node `backend/apps/ai_engine/models.py` unexpectedly reaches hub `Implementation Plan: LifeLens`"
+    },
+    {
+      "source": "Implementation Plan: LifeLens",
+      "target": "backend/apps/authentication/auth_backend.py",
+      "source_files": [
+        "docs/Implementation_Plan.md",
+        "backend/apps/authentication/auth_backend.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "crosses file types (doc \u2194 code); connects across different repos/directories; peripheral node `backend/apps/authentication/auth_backend.py` unexpectedly reaches hub `Implementation Plan: LifeLens`"
+    }
+  ],
+  "tokens": {
+    "input": 5907,
+    "output": 2369
+  }
+}

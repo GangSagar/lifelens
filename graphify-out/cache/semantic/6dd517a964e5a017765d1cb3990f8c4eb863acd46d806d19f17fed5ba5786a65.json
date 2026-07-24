@@ -1,0 +1,1 @@
+{"nodes": [{"id": "hld", "label": "High-Level Design (HLD): LifeLens", "file_type": "document", "source_file": "docs/HLD.md"}], "edges": [{"source": "hld", "target": "sync_design", "relation": "conceptually_related_to", "confidence": "INFERRED", "confidence_score": 0.9, "source_file": "docs/HLD.md"}], "hyperedges": []}

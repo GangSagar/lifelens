@@ -1,0 +1,1 @@
+{"nodes": [{"id": "readme", "label": "LifeLens: Personal Life Analytics Platform", "file_type": "document", "source_file": "docs/README.md"}], "edges": [{"source": "readme", "target": "implementation_plan", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "docs/README.md"}], "hyperedges": []}

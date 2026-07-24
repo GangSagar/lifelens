@@ -1,0 +1,362 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "AI Prompter Rules: LifeLens",
+      "file_type": "document",
+      "source_file": ".agent/AGENTS.md",
+      "id": "agent_agents",
+      "community": 5,
+      "norm_label": "ai prompter rules: lifelens"
+    },
+    {
+      "label": "AI Prompter Rules: LifeLens",
+      "file_type": "document",
+      "source_file": ".agent/AI_Rules.md",
+      "id": "agent_ai_rules",
+      "community": 0,
+      "norm_label": "ai prompter rules: lifelens"
+    },
+    {
+      "label": "AI Prompter Rules: LifeLens",
+      "file_type": "document",
+      "source_file": ".agents/AGENTS.md",
+      "id": "agents_agents",
+      "community": 6,
+      "norm_label": "ai prompter rules: lifelens"
+    },
+    {
+      "label": "API Contract: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/API_Contract.md",
+      "id": "api_contract",
+      "community": 0,
+      "norm_label": "api contract: lifelens"
+    },
+    {
+      "label": "Architecture Guidelines: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Architecture.md",
+      "id": "architecture",
+      "community": 3,
+      "norm_label": "architecture guidelines: lifelens"
+    },
+    {
+      "label": "Authentication & Security Design: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Authentication.md",
+      "id": "authentication",
+      "community": 0,
+      "norm_label": "authentication & security design: lifelens"
+    },
+    {
+      "label": "Changelog: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Changelog.md",
+      "id": "changelog",
+      "community": 0,
+      "norm_label": "changelog: lifelens"
+    },
+    {
+      "label": "Dashboard Interface Design: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Dashboard.md",
+      "id": "dashboard",
+      "community": 0,
+      "norm_label": "dashboard interface design: lifelens"
+    },
+    {
+      "label": "Deployment Guide: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Deployment_Guide.md",
+      "id": "deployment_guide",
+      "community": 0,
+      "norm_label": "deployment guide: lifelens"
+    },
+    {
+      "label": "Design Guidelines: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Design.md",
+      "id": "design",
+      "community": 0,
+      "norm_label": "design guidelines: lifelens"
+    },
+    {
+      "label": "High-Level Design (HLD): LifeLens",
+      "file_type": "document",
+      "source_file": "docs/HLD.md",
+      "id": "hld",
+      "community": 2,
+      "norm_label": "high-level design (hld): lifelens"
+    },
+    {
+      "label": "Implementation Plan: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Implementation_Plan.md",
+      "id": "implementation_plan",
+      "community": 4,
+      "norm_label": "implementation plan: lifelens"
+    },
+    {
+      "label": "Low-Level Design (LLD): LifeLens",
+      "file_type": "document",
+      "source_file": "docs/LLD.md",
+      "id": "lld",
+      "community": 1,
+      "norm_label": "low-level design (lld): lifelens"
+    },
+    {
+      "label": "Product Requirements Document (PRD): LifeLens",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "id": "prd",
+      "community": 0,
+      "norm_label": "product requirements document (prd): lifelens"
+    },
+    {
+      "label": "LifeLens: Personal Life Analytics Platform",
+      "file_type": "document",
+      "source_file": "docs/README.md",
+      "id": "readme",
+      "community": 0,
+      "norm_label": "lifelens: personal life analytics platform"
+    },
+    {
+      "label": "Database Schema: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Schema.md",
+      "id": "schema",
+      "community": 2,
+      "norm_label": "database schema: lifelens"
+    },
+    {
+      "label": "Synchronization Engine Design: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Sync_Design.md",
+      "id": "sync_design",
+      "community": 2,
+      "norm_label": "synchronization engine design: lifelens"
+    },
+    {
+      "label": "TODO Tracker: LifeLens Backlog",
+      "file_type": "document",
+      "source_file": "docs/TODO_Tracker.md",
+      "id": "todo_tracker",
+      "community": 4,
+      "norm_label": "todo tracker: lifelens backlog"
+    },
+    {
+      "label": "Testing Plan: LifeLens",
+      "file_type": "document",
+      "source_file": "docs/Testing_Plan.md",
+      "id": "testing_plan",
+      "community": 0,
+      "norm_label": "testing plan: lifelens"
+    },
+    {
+      "label": "SyncEventService",
+      "file_type": "code",
+      "source_file": "docs/LLD.md",
+      "id": "backend_sync_service",
+      "community": 1,
+      "norm_label": "synceventservice"
+    },
+    {
+      "label": "BaseAIProvider",
+      "file_type": "code",
+      "source_file": "docs/LLD.md",
+      "id": "backend_ai_provider",
+      "community": 1,
+      "norm_label": "baseaiprovider"
+    },
+    {
+      "label": "BasePlugin",
+      "file_type": "code",
+      "source_file": "docs/Architecture.md",
+      "id": "backend_plugin_base",
+      "community": 3,
+      "norm_label": "baseplugin"
+    }
+  ],
+  "links": [
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "agent_ai_rules"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "api_contract"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Architecture.md",
+      "source": "architecture",
+      "target": "backend_plugin_base"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "architecture"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "authentication"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "changelog"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "dashboard"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "deployment_guide"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "design"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.9,
+      "source_file": "docs/HLD.md",
+      "source": "hld",
+      "target": "sync_design"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "hld"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/Implementation_Plan.md",
+      "source": "implementation_plan",
+      "target": "todo_tracker"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "implementation_plan"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/LLD.md",
+      "source": "lld",
+      "target": "backend_ai_provider"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/LLD.md",
+      "source": "lld",
+      "target": "backend_sync_service"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "lld"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "prd"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "schema"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "sync_design"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "testing_plan"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/README.md",
+      "source": "readme",
+      "target": "todo_tracker"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "docs/Sync_Design.md",
+      "source": "sync_design",
+      "target": "schema"
+    }
+  ],
+  "hyperedges": []
+}

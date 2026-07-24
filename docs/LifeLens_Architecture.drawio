@@ -1,0 +1,539 @@
+<mxfile host="65bd71144e" pages="2">
+    <diagram id="hld" name="High-Level Design (HLD)">
+        <mxGraphModel dx="2809" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="hld-c1" value="EDGE WATCHERS &amp; AGENT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="-840" y="40" width="280" height="870" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-g1" value="ActivityWatch Watchers" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5faff;strokeColor=#00a2ed;strokeWidth=1;fontColor=#00a2ed;fontSize=11;fontStyle=1;align=center;verticalAlign=top;spacingTop=5;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-830" y="75" width="260" height="195" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-win" value="aw-watcher-window&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(OS Window Title Monitor)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#00a2ed;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="100" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-afk" value="aw-watcher-afk&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(User Input / Idle Watcher)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#00a2ed;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="152.5" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-web" value="aw-watcher-web&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Browser Tab &amp; URL Extension)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#00a2ed;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="210" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-g2" value="Custom Watchers (Built In-House)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbf6;strokeColor=#16a34a;strokeWidth=1;fontColor=#16a34a;fontSize=11;fontStyle=1;align=center;verticalAlign=top;spacingTop=5;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-830" y="290" width="260" height="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-vsc" value="VSCode Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Custom Workspace &amp; Edit Hook)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="330" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-inp" value="Input Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Privacy-First Click/Key Rate)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="390" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-tmx" value="tmux Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Terminal Session &amp; Pane Tracker)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="450" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-obs" value="Obsidian Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Knowledge Base Vault Monitor)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="510" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-spot" value="Spotify Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Music Track &amp; Playback Sync)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="570" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-stm" value="Steam Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Active Game &amp; Playtime Tracker)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="630" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-med" value="Media Player Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Local Audio/Video Playing State)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="690" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-utl" value="Utilization Watcher&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(System hardware metrics: CPU/RAM)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="750" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-buf" value="Local Event Buffer (SQLite)&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;[Offline Event Buffering]&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7c3aed;strokeWidth=1.5;fontColor=#09090b;fontSize=12;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-820" y="840" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-c2" value="GATEWAY LAYER" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="-419.99999999999994" y="105" width="180" height="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-nginx" value="Nginx Proxy / SSL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=12;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-399.99999999999994" y="155" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-lim" value="Rate Limiter&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(IP &amp; User Limit)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-399.99999999999994" y="235" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-jwks" value="JWKS JWT Validator&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Clerk Keys Check)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-399.99999999999994" y="325" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-c5" value="ANALYTICAL PORTAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="-420" y="485" width="180" height="285" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-dash" value="Dashboard UI&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Next.js App Router)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7c3aed;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-399.99999999999994" y="535" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-recharts" value="Recharts Widget&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Gantt &amp; Heatmaps)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-399.99999999999994" y="615" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-clerk-client" value="Clerk Auth Client&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(OAuth &amp; Identity)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-399.99999999999994" y="695" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-c3" value="BACKEND ENGINE (Django REST)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="-120" y="105" width="280" height="655" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-ingest" value="Event Ingestion API&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(/sync/events/ View)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7c3aed;strokeWidth=1.5;fontColor=#09090b;fontSize=12;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="155" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-auth" value="API Key Auth Handler&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(PBKDF2 Hash Matcher)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="235" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-dedup" value="Deduplication Engine&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(SHA256 data_hash DB Check)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="315" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-sync" value="Sync Engine Service&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Clock Drift &amp; TZ Adjuster)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="395" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-plugin" value="Plugin Registry Manager&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Resolves Normalizer Schemas)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="475" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-metrics" value="Metrics Builder Service&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Compile Daily Focus &amp; Swaps)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="565" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-ai" value="AI Prompter Adapter&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Structured JSON Prompts)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="-100" y="675" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-c4" value="DATA STORES &amp; CLOUD" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;glass=0;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="120" width="230" height="630" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-db" value="Neon PostgreSQL DB&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Partitions + GIN Indexes)&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffffff;strokeColor=#7c3aed;strokeWidth=2;fontColor=#09090b;fontSize=12;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="170" width="190" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-redis" value="Redis Cache&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(API Rate &amp; Query Caches)&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="280" width="190" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-clerk" value="Clerk Auth System&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Third-Party Identity Provider)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="390" width="190" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-gemini" value="Gemini Cloud API&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Structured Markdown insights)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f8ff;strokeColor=#00a2ed;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="510" width="190" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-ollama" value="Ollama Local LLM&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Local Offline summaries)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0faf3;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="600" width="190" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-win" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-win" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-950" y="120"/>
+                            <mxPoint x="-950" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-afk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-afk" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-940" y="173"/>
+                            <mxPoint x="-940" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-web" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-web" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-930" y="230"/>
+                            <mxPoint x="-930" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-vsc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-vsc" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-920" y="350"/>
+                            <mxPoint x="-920" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-inp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-inp" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-910" y="410"/>
+                            <mxPoint x="-910" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-tmx" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-tmx" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-900" y="470"/>
+                            <mxPoint x="-900" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-obs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-obs" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-890" y="530"/>
+                            <mxPoint x="-890" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-spot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-spot" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-880" y="590"/>
+                            <mxPoint x="-880" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-stm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-stm" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-870" y="650"/>
+                            <mxPoint x="-870" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-med" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-med" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-860" y="710"/>
+                            <mxPoint x="-860" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-utl" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-utl" target="hld-buf" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-850" y="770"/>
+                            <mxPoint x="-850" y="865"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-buf-nginx" value="Sync Batches" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" source="hld-buf" target="hld-nginx" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-520" y="865"/>
+                            <mxPoint x="-520" y="160"/>
+                        </Array>
+                        <mxPoint x="-370" y="160" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-nginx-lim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-nginx" target="hld-lim" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-lim-ingest" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="1" source="hld-lim" target="hld-ingest" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-170" y="260"/>
+                            <mxPoint x="-170" y="168"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-nginx-jwks" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" parent="1" source="hld-nginx" target="hld-jwks" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-440" y="193"/>
+                            <mxPoint x="-440" y="350"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-jwks-clerk" value="Fetch Keys" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" parent="1" source="hld-jwks" target="hld-clerk" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-200" y="338"/>
+                            <mxPoint x="-200" y="50"/>
+                            <mxPoint x="290" y="50"/>
+                            <mxPoint x="290" y="420"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-jwks-metrics" value="Query API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="hld-jwks" target="hld-metrics" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-200" y="350"/>
+                            <mxPoint x="-200" y="590"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-dash-nginx" value="Fetch Analytics" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" source="hld-dash" target="hld-nginx" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-480" y="555"/>
+                            <mxPoint x="-480" y="175"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-dash-recharts" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-dash" target="hld-recharts" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-dash-clerk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" parent="1" source="hld-dash" target="hld-clerk-client" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-400" y="575"/>
+                            <mxPoint x="-440" y="575"/>
+                            <mxPoint x="-440" y="720"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-clerk-client-gateway" value="Token JWT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="hld-clerk-client" target="hld-clerk" edge="1">
+                    <mxGeometry x="-0.437" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-330" y="810"/>
+                            <mxPoint x="200" y="810"/>
+                            <mxPoint x="200" y="435"/>
+                        </Array>
+                        <mxPoint x="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-ingest-auth" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-ingest" target="hld-auth" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-auth-db" value="PBKDF2 Match" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;entryX=0;entryY=0;entryDx=0;entryDy=27.5;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="hld-auth" target="hld-db" edge="1">
+                    <mxGeometry x="0.104" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="180" y="260"/>
+                            <mxPoint x="180" y="198"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-ingest-dedup" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="hld-ingest" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="-140" y="180"/>
+                            <mxPoint x="-140" y="340"/>
+                        </Array>
+                        <mxPoint x="-100" y="340" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-dedup-sync" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-dedup" target="hld-sync" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-sync-plugin" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="hld-sync" target="hld-plugin" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-sync-db" value="Bulk Insert" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="hld-sync" target="hld-db" edge="1">
+                    <mxGeometry x="0.4189" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="200" y="420"/>
+                            <mxPoint x="200" y="210"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-metrics-db" value="SQL Aggregates" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;entryX=0;entryY=0;entryDx=0;entryDy=52.5;entryPerimeter=0;" parent="1" source="hld-metrics" target="hld-db" edge="1">
+                    <mxGeometry x="-0.572" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="320" y="580"/>
+                            <mxPoint x="320" y="223"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-metrics-redis" value="Cache Hits" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="hld-metrics" target="hld-redis" edge="1">
+                    <mxGeometry x="-0.4648" y="-2" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="140" y="600"/>
+                            <mxPoint x="350" y="600"/>
+                            <mxPoint x="350" y="320"/>
+                        </Array>
+                        <mxPoint x="1" y="1" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-metrics-ai" value="Daily Summary Trigger" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" source="hld-metrics" target="hld-ai" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="hld-e-ai-gemini" value="Gemini API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#00a2ed;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" parent="1" source="hld-ai" target="hld-gemini" edge="1">
+                    <mxGeometry x="0.4182" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="220" y="688"/>
+                            <mxPoint x="220" y="525"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="hld-e-ai-ollama" value="Ollama API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#16a34a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=10;fontFamily=Outfit,Inter,Helvetica;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" target="hld-ollama" edge="1">
+                    <mxGeometry x="-0.1233" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="485" y="710"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                        <mxPoint x="140" y="710" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xiJjfie4UDsx9leJdW4_-2" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#7C3AED;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" source="hld-ai" target="hld-db" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="20" y="790"/>
+                            <mxPoint x="650" y="790"/>
+                            <mxPoint x="650" y="210"/>
+                        </Array>
+                        <mxPoint x="140" y="700" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="xiJjfie4UDsx9leJdW4_-3" value="Save Summary MD" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="xiJjfie4UDsx9leJdW4_-2" connectable="0" vertex="1">
+                    <mxGeometry x="-0.535" y="-5" relative="1" as="geometry">
+                        <mxPoint x="199" y="-5" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="lld" name="Low-Level Design (LLD)">
+        <mxGraphModel dx="1162" dy="585" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="lld-c1" value="DATABASE MODELS (UML CLASS DIAGRAM)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="20" width="900" height="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-u" value="&lt;b&gt;User&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;+ id: UUID &lt;font color=&quot;#52525b&quot;&gt;{PK}&lt;/font&gt;&lt;br/&gt;+ email: String &lt;font color=&quot;#52525b&quot;&gt;{UK}&lt;/font&gt;&lt;br/&gt;+ username: String &lt;font color=&quot;#52525b&quot;&gt;{UK}&lt;/font&gt;&lt;br/&gt;+ date_joined: DateTime&lt;br/&gt;&lt;hr/&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;align=left;spacingLeft=8;fontSize=11;fontFamily=JetBrains Mono,Outfit,Inter;" parent="1" vertex="1">
+                    <mxGeometry x="450" y="90" width="180" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-key" value="&lt;b&gt;PersonalAPIKey&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;+ id: UUID &lt;font color=&quot;#52525b&quot;&gt;{PK}&lt;/font&gt;&lt;br/&gt;+ user_id: FK&lt;br/&gt;+ name: String&lt;br/&gt;+ prefix: String&lt;br/&gt;+ hashed_key: String&lt;br/&gt;+ created_at: DateTime&lt;br/&gt;+ expires_at: DateTime&lt;br/&gt;+ is_active: Boolean&lt;br/&gt;&lt;hr/&gt;+ has_expired(): Boolean" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;align=left;spacingLeft=8;fontSize=11;fontFamily=JetBrains Mono,Outfit,Inter;" parent="1" vertex="1">
+                    <mxGeometry x="230" y="135" width="180" height="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-bucket" value="&lt;b&gt;Bucket&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;+ id: UUID &lt;font color=&quot;#52525b&quot;&gt;{PK}&lt;/font&gt;&lt;br/&gt;+ user_id: FK&lt;br/&gt;+ client_id: String &lt;font color=&quot;#52525b&quot;&gt;{UK}&lt;/font&gt;&lt;br/&gt;+ type: String&lt;br/&gt;+ hostname: String&lt;br/&gt;+ client_name: String&lt;br/&gt;+ metadata: JSONB&lt;br/&gt;&lt;hr/&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;align=left;spacingLeft=8;fontSize=11;fontFamily=JetBrains Mono,Outfit,Inter;" parent="1" vertex="1">
+                    <mxGeometry x="670" y="130" width="180" height="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-event" value="&lt;b&gt;Event&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;+ id: UUID &lt;font color=&quot;#52525b&quot;&gt;{PK}&lt;/font&gt;&lt;br/&gt;+ bucket_id: FK&lt;br/&gt;+ timestamp: DateTime&lt;br/&gt;+ duration: Interval&lt;br/&gt;+ data: JSONB&lt;br/&gt;+ data_hash: String &lt;font color=&quot;#52525b&quot;&gt;{UK}&lt;/font&gt;&lt;br/&gt;+ created_at: DateTime&lt;br/&gt;&lt;hr/&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;align=left;spacingLeft=8;fontSize=11;fontFamily=JetBrains Mono,Outfit,Inter;" parent="1" vertex="1">
+                    <mxGeometry x="900" y="130" width="200" height="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-summary" value="&lt;b&gt;AISummary&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;+ id: UUID &lt;font color=&quot;#52525b&quot;&gt;{PK}&lt;/font&gt;&lt;br/&gt;+ user_id: FK&lt;br/&gt;+ date: Date&lt;br/&gt;+ type: String&lt;br/&gt;+ summary_text: Text&lt;br/&gt;+ metrics_payload: JSONB&lt;br/&gt;+ created_at: DateTime&lt;br/&gt;&lt;hr/&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;align=left;spacingLeft=8;fontSize=11;fontFamily=JetBrains Mono,Outfit,Inter;" parent="1" vertex="1">
+                    <mxGeometry x="450" y="250" width="180" height="135" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-e-u-key" value="1 to 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=diamond;endFill=1;startArrow=none;fontColor=#71717a;fontSize=9;" parent="1" source="lld-u" target="lld-key" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-e-u-bucket" value="1 to 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=diamond;endFill=1;startArrow=none;fontColor=#71717a;fontSize=9;" parent="1" source="lld-u" target="lld-bucket" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-e-bucket-event" value="1 to 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7c3aed;strokeWidth=1.5;endArrow=diamond;endFill=1;startArrow=none;fontColor=#71717a;fontSize=9;" parent="1" source="lld-bucket" target="lld-event" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-e-u-summary" value="1 to 0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=diamond;endFill=1;startArrow=none;fontColor=#71717a;fontSize=9;" parent="1" source="lld-u" target="lld-summary" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-c2" value="INGESTION PROCESS PIPELINE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1130" y="20" width="220" height="790" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-start" value="Sync Request Recv" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="70" width="150" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-auth" value="API Key Match?" style="shape=rhombus;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f0a30a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="130" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-schema" value="DRF Serializer Check" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="220" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-drift" value="Correct Clock Drift&lt;br/&gt;(Offset Skew Check)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="285" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-tz" value="Convert Time to UTC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="350" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-hash" value="Compute data_hash&lt;br/&gt;(SHA256 Sig)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="415" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-priority" value="Timeline Conflict?" style="shape=rhombus;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f0a30a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="480" width="150" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-resolve" value="Apply Priority Score&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Coding &gt; Writing &gt; Browser)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="565" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-insert" value="Bulk Database Write&lt;br/&gt;&lt;b&gt;ON CONFLICT DO NOTHING&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#7c3aed;strokeWidth=1.5;fontColor=#09090b;fontSize=10;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="630" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-response" value="Return Status 201&lt;br/&gt;(Ingest Summary counts)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="695" width="150" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-flow-end" value="End Session" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#27272a;strokeWidth=1.5;fontColor=#09090b;fontSize=11;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="1165" y="760" width="150" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-start-auth" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-start" target="lld-flow-auth" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-auth-schema" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=9;" parent="1" source="lld-flow-auth" target="lld-flow-schema" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-auth-err" value="No (401)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#ef4444;fontSize=9;" parent="1" source="lld-flow-auth" target="lld-flow-response" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1400" y="160"/>
+                            <mxPoint x="1400" y="715"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lld-fe-schema-drift" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-schema" target="lld-flow-drift" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-drift-tz" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-drift" target="lld-flow-tz" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-tz-hash" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-tz" target="lld-flow-hash" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-hash-priority" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-hash" target="lld-flow-priority" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-priority-resolve" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=9;" parent="1" source="lld-flow-priority" target="lld-flow-resolve" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-priority-insert" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;fontColor=#71717a;fontSize=9;" parent="1" source="lld-flow-priority" target="lld-flow-insert" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1380" y="510"/>
+                            <mxPoint x="1380" y="650"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lld-fe-resolve-insert" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-resolve" target="lld-flow-insert" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-insert-stats" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-insert" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-stats-response" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" target="lld-flow-response" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-fe-response-end" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#71717a;strokeWidth=1.5;endArrow=block;endFill=1;" parent="1" source="lld-flow-response" target="lld-flow-end" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-c3" value="CLEAN ARCHITECTURE DEPENDENCY BOUNDARIES" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=14;fontStyle=1;align=center;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="220" y="430" width="900" height="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-ly-ext" value="EXTERNAL FRAMEWORKS &amp; DRIVERS&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Next.js Web Portal, Neon PostgreSQL DB, Redis Cache, Clerk Auth, Gemini Cloud/Ollama APIs)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fbfbfe;strokeColor=#7c3aed;strokeWidth=2;fontColor=#7c3aed;fontSize=11;fontStyle=1;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="240" y="475" width="860" height="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-ly-adap" value="INTERFACE ADAPTERS&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(Django Views / Controllers, DRF Serializers, BaseAIProvider Adapters)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5faff;strokeColor=#00a2ed;strokeWidth=2;fontColor=#00a2ed;fontSize=11;fontStyle=1;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="300" y="525" width="740" height="245" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-ly-use" value="APPLICATION USE CASES &amp; SERVICE ENGINES&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;(SyncEventService, MetricsBuilder, PluginRegistry, PromptBuilderService)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbf6;strokeColor=#16a34a;strokeWidth=2;fontColor=#16a34a;fontSize=11;fontStyle=1;verticalAlign=top;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="575" width="620" height="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-ly-ent" value="CORE DOMAIN ENTITIES&lt;br/&gt;&lt;font color=&quot;#09090b&quot;&gt;(User, PersonalAPIKey, Bucket, Event, AISummary)&lt;/font&gt;&lt;br/&gt;&lt;font color=&quot;#52525b&quot;&gt;[Zero External Dependencies]&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffff0;strokeColor=#f0a30a;strokeWidth=2;fontColor=#f0a30a;fontSize=11;fontStyle=1;verticalAlign=middle;spacingTop=10;fontFamily=Outfit,Inter,Helvetica;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="625" width="500" height="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="lld-e-dep1" value="DEPENDS ON INWARD ONLY" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f0a30a;strokeWidth=2;endArrow=block;endFill=1;fontColor=#f0a30a;fontSize=10;fontStyle=1;fontFamily=Outfit,Inter,Helvetica;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="lld-ly-ext" target="lld-ly-adap" edge="1">
+                    <mxGeometry x="-0.2089" y="-60" relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="170" y="554"/>
+                            <mxPoint x="170" y="648"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lld-e-dep2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f0a30a;strokeWidth=2;endArrow=block;endFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" parent="1" source="lld-ly-adap" target="lld-ly-use" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="190" y="586"/>
+                            <mxPoint x="190" y="663"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="lld-e-dep3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f0a30a;strokeWidth=2;endArrow=block;endFill=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="lld-ly-use" target="lld-ly-ent" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="619"/>
+                            <mxPoint x="210" y="678"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

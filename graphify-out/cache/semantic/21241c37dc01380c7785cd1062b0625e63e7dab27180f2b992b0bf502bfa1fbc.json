@@ -1,0 +1,1 @@
+{"nodes": [{"id": "implementation_plan", "label": "Implementation Plan: LifeLens", "file_type": "document", "source_file": "docs/Implementation_Plan.md"}], "edges": [{"source": "implementation_plan", "target": "todo_tracker", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "docs/Implementation_Plan.md"}], "hyperedges": []}
